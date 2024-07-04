@@ -13,4 +13,4 @@ Videohash2 was forked from Videohash to improve maintenance and create new featu
 To cite videohash visit <https://doi.org/10.5281/zenodo.4448295>.
 
 ## License
-videohash is released under the [MIT License](https://github.com/akamhy/videohash/blob/master/LICENSE).
+videohash is released under the [MIT License](https://github.com/demmenie/videohash2/blob/master/LICENSE).
