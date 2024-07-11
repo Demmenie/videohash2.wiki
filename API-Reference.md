@@ -26,8 +26,12 @@ Only one parameter out of `path` and `url` must have an argument, passing both w
 
  * **Parameters:**
 
-> * video_path - Absolute path of the video file.
+> * url - URL string leading to a video.
+> * path - Absolute path of a video file.
+> * storage_path - If a url is supplied, this is where you want the video to be stored.
+> * do_not_copy - Boolean value determining if you want the video to be copied into temporary storage. The default is True.
 > * ffmpeg_path - Path of the FFmpeg software if not in path.
+
 
 
 
